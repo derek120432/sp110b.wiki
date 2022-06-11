@@ -8,7 +8,7 @@ MSYS2和WSL都是用window模擬Linux功能，WSL會高度類似Linux，不過�
 ***
 用GCC執行C
 ```
-gcc hello.c -o hello   # 會編譯成exe檔
+gcc hello.c -o hello  
 ./hello   # 執行檔案
 
 # 編譯、主譯、連結，一起做
