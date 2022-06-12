@@ -26,6 +26,8 @@ gcc -Wall -L./lib/ -I./include/ -o foo.o foo.c # -W用all表示所有的編譯wa
 gcc -Wall -L../lib -I../include -lX11 -lXext -lm -o xprog xprog.c
       
 ```
+# x86組合語言
+https://codingnote.cc/zh-tw/p/116157/
 # objump
 objdump 可以把目的檔反組譯。
 ```
