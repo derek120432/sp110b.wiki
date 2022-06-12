@@ -1,8 +1,7 @@
 # 上課內容
-```
-[系統程式 -- 第 7 章 高階語言](https://www.slideshare.net/ccckmit/7-73472909)
-[系統程式 -- 第 8 章 編譯器](https://www.slideshare.net/ccckmit/8-73472916)
-```
+* [系統程式 -- 第 7 章 高階語言](https://www.slideshare.net/ccckmit/7-73472909)
+* [系統程式 -- 第 8 章 編譯器](https://www.slideshare.net/ccckmit/8-73472916)
+
 ***
 # 語法理論
 * 利用生成規則 BNF、EBNF描述程式的語法，生成的是一顆樹
