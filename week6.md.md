@@ -33,5 +33,5 @@ gcc -O3 -c add.c -o add  // 最小化程式碼
 objdump -d add
 ```
 # 資料來源
-[用Open Source工具開發軟體: 新軟體開發關念](http://www.study-area.org/cyril/opentools/opentools/gcc.html)
-[重要的選項或旗標(FLAGS)](http://www.study-area.org/cyril/opentools/opentools/x864.html)
+*　[用Open Source工具開發軟體: 新軟體開發關念](http://www.study-area.org/cyril/opentools/opentools/gcc.html)
+＊　[重要的選項或旗標(FLAGS)](http://www.study-area.org/cyril/opentools/opentools/x864.html)
