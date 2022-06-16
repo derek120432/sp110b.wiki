@@ -1,5 +1,13 @@
 # 例題練習
-* 
-* 
-* 
-* 
+* io1.c
+* echo1.c
+* fecho1.c
+* fecho2.c
+* stderr1.c
+* stderr2.c
+* myshell1.c
+* myshell2.c
+* time.c:
+* server.c
+* client.c
+* net.c
